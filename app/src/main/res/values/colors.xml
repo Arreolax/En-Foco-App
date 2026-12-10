@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary App Palette -->
+    <color name="primary_color">#6750A4</color>
+    <color name="primary_container_color">#EADDFF</color>
+
+    <!-- Centralized Widget Color Definitions -->
+    <color name="widget_background_color">#0B353A</color>
+    <color name="widget_add_button_color">#52D0D8</color>
+    <color name="widget_title_text_color">#FFFFFF</color>
+    <color name="widget_sub_text_color">#B0BEC5</color>
+    <color name="widget_check_border_color">#FFFFFF</color>
+</resources>
